@@ -39,7 +39,7 @@ section {
     border-top-right-radius: 0;
     border-bottom-left-radius: 0;
     margin-top: 0;
-    position: fixed;
+    position: sticky;
     top: 0;
     min-height: 0vh;
     z-index: 9999;
@@ -213,7 +213,7 @@ a {
 
 .login-section {
     justify-content: center;
-    margin-top: 100px;
+    margin-top: 40px;
 }
 
 .login-h1 {

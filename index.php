@@ -12,5 +12,6 @@ $url = $_SERVER["REQUEST_URI"];
 $url_arr = array_slice((explode("/", $url)), 2);
 include((explode("/", $url)[2] == "public") ? "public/index.php" : "private/index.php");
 ?>
+
 </body>
 </html>

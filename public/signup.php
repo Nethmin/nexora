@@ -1,6 +1,6 @@
-<section>
+<section class="login-section">
     <form action="home.php">
-        <h1>Sign In</h1>
+        <h1 class="login-h1">Sign In</h1>
         <div class="inputbox">
             <input type="first_name" required>
             <label for="">First Name</label>
