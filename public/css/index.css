@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+section {
+    position: relative;
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    backdrop-filter: blur(55px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 3rem;
+}
+
+.ribbon {
+    width: 100%;
+    border: 0px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    align-items: start;
+    margin-top: 0px;
+    position: fixed;
+    top: 0;
+    min-height: 0vh;
+    z-index: 9999;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    left: 5px;
+    position: flex-start;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    background-color: transparent;
+    gap: 20px;
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #9c7c52;
+    border-radius: 5px;
+    background-color: #f7f7f7;
+
+}
+
+.dropdown {
+    white-space: nowrap;
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    background-color: rgba(255, 255, 255);
+    width: max-content;
+    white-space: nowrap;
+    position: absolute;
+    display: none;
+    z-index: 1;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    top: 100%;
+}
+
+.dropdown-content a {
+    display: block;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}

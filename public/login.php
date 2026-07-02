@@ -1,25 +1,12 @@
 <?php
-    if(isset($_POST["email"])){
-        echo $_POST["email"];
-    }
+if (isset($_POST["email"])) {
+    echo $_POST["email"];
+}
 
 ?>
-
-<html>
-<head>
-    <title>Login Page</title>
-    <link rel="stylesheet" href="css/login.css">
-</head>
-
-<body>
-<section class="ribon">
-    <img class="logo" src="images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of NEXORA">
-    <h1>NEXORA - Student Support Platform</h1>
-
-</section>
-<section>
+<section class="login-section">
     <form method="post" action="/nexora/public/login">
-        <h1>Login</h1>
+        <h1 class="login-h1">Login</h1>
         <div class="inputbox">
             <ion-icon name="mail-outline"></ion-icon>
             <input type="email" name="email" required>
@@ -37,10 +24,8 @@
         </div>
         <button>Log in</button>
         <div class="register">
-            <p>Don't have an account? <a href="#">Register</a></p>
+            <p>Don't have an account? <a href="/nexora/public/signup">Register</a></p>
         </div>
     </form>
 </section>
-</body>
-</html>
 
