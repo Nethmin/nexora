@@ -33,7 +33,7 @@
             </div>
         </div>
         <div>
-            <a href="public/footer">About</a>                <!--about is at the bottom-->
+            <a href="public/about">About</a>                <!--about is at the bottom-->
         </div>
         <div>
             <a href="public/help">Help</a>
@@ -44,6 +44,8 @@
     </nav>
 </section>
 
+
+
 <?php
 global $url_arr;
 $url_arr = array_splice($url_arr, 1);
@@ -52,26 +54,28 @@ switch ($url_arr[0]) {
         include "home.php";
         break;
     case "login":
-        include("login.php");
+        include "login.php";
         break;
     case "signup":
-        include("signup.php");
+        include "signup.php";
         break;
     case "help":
-        include("help.php");
+        include "help.php";
         break;
-//        todo : should be in private
+    case "about":  /*todo remove if possible*/
+        include "about.php";
+        break;
     case "scholarships":
-        include("scholarships.php");
+        include "scholarships.php";
         break;
     case "health":
-        include("health.php");
+        include "health.php";
         break;
     case "resources":
-        include("resources.php");
+        include "resources.php";
         break;
     default:
-        include("_404.php");
+        include "components/_404.php";
         break;
 }
 
@@ -83,6 +87,6 @@ switch ($url_arr[0]) {
     case "signup":
         break;
     default:
-        include("footer.php");
+        include "components/footer.php";
         break;
 }

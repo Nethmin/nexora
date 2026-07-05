@@ -1,31 +1,31 @@
-<section class="ribon">
+<section class="ribbon">
     <nav class="navbar">
-        <img class="logo" src="public/images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of UOC">
+        <img class="logo" src="public/images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of NEXORA">
         <div class="dropdown">
-            <a href="Home.html">Home</a>
+            <a href="public/home">Home</a>
             <div class="dropdown-content">
-                <a href="Home 1">Home 1</a>
-                <a href="Home 2">Home 2</a>
+                <a href="#introduction">Introduction</a>
+                <a href="#services">Our Services</a>
                 <a href="Home 3">Home 3</a>
             </div>
         </div>
         <div class="dropdown">
-            <a href="schol.php">Scolarships</a>
+            <a href="public/scholarships">Scholarships</a>
             <div class="dropdown-content">
-                <a href="#">Scolarship 1</a>
-                <a href="#">Scolarship 2</a>
-                <a href="#">Scolarship 3</a>
+                <a href="#">Scholarship 1</a>
+                <a href="#">Scholarship 2</a>
+                <a href="#">Scholarship 3</a>
             </div>
         </div>
         <div class="dropdown">
-            <a href="health.php">Health</a>
+            <a href="public/health">Health</a>
             <div class="dropdown-content">
                 <a href="#">Channeling</a>
-                <a href="#">Councelling</a>
+                <a href="#">Counselling</a>
             </div>
         </div>
         <div class="dropdown">
-            <a href="resource.php">Resource Hub</a>
+            <a href="public/resources">Resource Hub</a>
             <div class="dropdown-content">
                 <a href="#">Request</a>
                 <a href="#">Donate</a>
@@ -33,15 +33,15 @@
             </div>
         </div>
         <div>
-            <a href="#footer">About</a>                <!--about is at the bottom-->
+            <a href="public/about">About</a>                <!--about is at the bottom-->
         </div>
         <div>
-            <a href="help.php">Help</a>
+            <a href="public/help">Help</a>
         </div>
         <div>
-            <a href="login.php">Log in</a>                <!--login should be in the right corner-->
+            <a href="public/login">Log in</a>                <!--login should be in the right corner-->
         </div>
     </nav>
-
 </section>
+
 

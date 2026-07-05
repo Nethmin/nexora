@@ -1,5 +1,5 @@
 <section class="login-section">
-    <form action="home.php">
+    <form action="/nexora/public/signup">
         <h1 class="login-h1">Sign In</h1>
         <div class="inputbox">
             <input type="first_name" required>
