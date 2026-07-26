@@ -64,7 +64,7 @@ a {
     margin-top: 0;
     position: sticky;
     top: 0;
-    min-height: 0vh;
+    min-height: 0;
     z-index: 9999;
 }
 
@@ -114,7 +114,7 @@ a {
     /*top: 0;*/
     display: none;
     z-index: 1;
-    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
     top: 100%;
 }
 
@@ -183,6 +183,7 @@ td section {
     height: 450px;
 }
 
+
 td section:hover {
     background-color: #f7f7f7;
     width: 92%;
@@ -199,7 +200,7 @@ hr {
 }
 
 /*login & sign in- todo called in login.html*/
-login_h1 {
+.login_h1 {
     font-size: 1.5rem;
     text-align: center;
 }
@@ -235,14 +236,6 @@ input:valid ~ label {
     font-size: 1rem;
     padding: 0 35px 0 5px;
     color: #000000;
-}
-
-.inputbox ion-icon {
-    position: absolute;
-    right: 8px;
-    color: #000000;
-    font-size: 1.2rem;
-    top: 20px;
 }
 
 .forget {

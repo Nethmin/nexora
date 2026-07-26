@@ -8,10 +8,22 @@
 </head>
 <body>
 <?php
+//$url = $_SERVER["REQUEST_URI"];
+//$url_arr = array_slice((explode("/", $url)), 2);
+//include((explode("/", $url)[2] == "public") ? "public/index.php" : "private/index.php");
+//?>
+<!--todo show ayya-->
+<?php
 $url = $_SERVER["REQUEST_URI"];
 $url_arr = array_slice((explode("/", $url)), 2);
-include((explode("/", $url)[2] == "public") ? "public/index.php" : "private/index.php");
-?>
 
+$parts = explode("/", $url);
+$section = isset($parts[2]) ? $parts[2] : '';
+
+include(
+$section == "admin" ? "admin/index.php" :
+        ($section == "public" ? "public/index.php" : "private/index.php")
+);
+?>
 </body>
 </html>

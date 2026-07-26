@@ -1,4 +1,3 @@
-<html>
 <head>
 	<title>Help Page</title>
 	<link rel = "stylesheet" href = "css/help.css">
@@ -69,4 +68,3 @@
 	</div>
 
 </body>
-</html>

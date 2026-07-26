@@ -20,7 +20,7 @@ if (isset($_POST["email"])) {
             <a href="#">Forget Password<br></a>
             <label for=""><input type="checkbox">Remember Me</label>        <!--there should be a sign in part-->
         </div>
-        <a href = "private/home"><button>Log in</button></a> <!--todo <a> should be removed -->
+        <button>Log in</button><!--todo should go to private home -->
         <div class="register">
             <p>Don't have an account? <a href="/nexora/public/signup">Register</a></p>
         </div>
