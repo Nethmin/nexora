@@ -48,6 +48,7 @@
 
 <?php
 global $url_arr;
+$url_arr = array("home", "login", "signup","help","about","scholarships","health","resources");
 $url_arr = array_splice($url_arr, 1);
 switch ($url_arr[0]) {
     case "home":
