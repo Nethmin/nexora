@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/nexora.iml" filepath="$PROJECT_DIR$/.idea/nexora.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/nexora2.iml" filepath="$PROJECT_DIR$/.idea/nexora2.iml" />
     </modules>
   </component>
 </project>

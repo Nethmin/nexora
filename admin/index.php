@@ -52,7 +52,7 @@
 <?php
 global $url_arr;
 //$url_arr = array_splice($url_arr, 2);
-switch ($url_arr[1]) {
+switch ($url_arr[2]) {
     case "dashboard":
         include "dashboard.php";
         break;

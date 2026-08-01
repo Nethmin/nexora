@@ -13,7 +13,7 @@
                 <td>
                     <a href="admin/scholarships">
                         <section>
-                            <img src="public/images/Gemini_Generated_Image_a3r3w9a3r3w9a3r3.png"
+                            <img src="student/images/Gemini_Generated_Image_a3r3w9a3r3w9a3r3.png"
                                  alt="Financial Assistance">
                         </section>
                     </a>
@@ -21,7 +21,7 @@
                 <td>
                     <a href="admin/health">
                         <section>
-                            <img src="public/images/Gemini_Generated_Image_n21dmpn21dmpn21d.png"
+                            <img src="student/images/Gemini_Generated_Image_n21dmpn21dmpn21d.png"
                                  alt="Health & medical Support">
                         </section>
                     </a>
@@ -29,7 +29,7 @@
                 <td>
                     <a href="admin/resources">
                         <section>
-                            <img src="public/images/Gemini_Generated_Image_vd2bbsvd2bbsvd2b.png" alt="Resource Hub">
+                            <img src="student/images/Gemini_Generated_Image_vd2bbsvd2bbsvd2b.png" alt="Resource Hub">
                         </section>
                     </a>
 

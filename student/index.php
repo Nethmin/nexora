@@ -1,8 +1,8 @@
 <section class="ribbon">
     <nav class="navbar">
-        <img class="logo" src="public/images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of NEXORA">
+        <img class="logo" src="student/images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of NEXORA">
         <div class="dropdown">
-            <a href="public/home">Home</a>
+            <a href="student/home">Home</a>
             <div class="dropdown-content">
                 <a href="#introduction">Introduction</a>
                 <a href="#services">Our Services</a>
@@ -10,7 +10,7 @@
             </div>
         </div>
         <div class="dropdown">
-            <a href="public/scholarships">Scholarships</a>
+            <a href="student/scholarships">Scholarships</a>
             <div class="dropdown-content">
                 <a href="#">Scholarship 1</a>
                 <a href="#">Scholarship 2</a>
@@ -18,14 +18,14 @@
             </div>
         </div>
         <div class="dropdown">
-            <a href="public/health">Health</a>
+            <a href="student/health">Health</a>
             <div class="dropdown-content">
                 <a href="#">Channeling</a>
                 <a href="#">Counselling</a>
             </div>
         </div>
         <div class="dropdown">
-            <a href="public/resources">Resource Hub</a>
+            <a href="student/resources">Resource Hub</a>
             <div class="dropdown-content">
                 <a href="#">Request</a>
                 <a href="#">Donate</a>
@@ -33,13 +33,19 @@
             </div>
         </div>
         <div>
-            <a href="public/about">About</a>                <!--about is at the bottom-->
+            <a href="student/dashboard">Dashboard</a>
         </div>
         <div>
-            <a href="public/help">Help</a>
+            <a href="student/about">About</a>                <!--about is at the bottom-->
         </div>
         <div>
-            <a href="public/login">Log in</a>                <!--login should be in the right corner-->
+            <a href="student/help">Help</a>
+        </div>
+        <div>
+            <a href="student/login">Log in</a>                <!--login should be in the right corner-->
+        </div>
+        <div>
+            <a href="student/login">Log in</a>                <!--login should be in the right corner-->
         </div>
     </nav>
 </section>
@@ -48,9 +54,9 @@
 
 <?php
 global $url_arr;
-$url_arr = array("home", "login", "signup","help","about","scholarships","health","resources");
-$url_arr = array_splice($url_arr, 1);
-switch ($url_arr[0]) {
+//$url_arr = array("home", "login", "signup","help","about","scholarships","health","resources");
+//$url_arr = array_slice($url_arr, 1);
+switch ($url_arr[2]) {
     case "home":
         include "home.php";
         break;
@@ -75,6 +81,9 @@ switch ($url_arr[0]) {
     case "resources":
         include "resources.php";
         break;
+    case "dashboard":
+        include "dashboard.php";
+        break;
     default:
         include "components/_404.php";
         break;
@@ -83,7 +92,7 @@ switch ($url_arr[0]) {
 //global $url_arr;
 //$url_arr = array_splice($url_arr, 1);
 //
-switch ($url_arr[0]) {
+switch ($url_arr[2]) {
     case "login":
     case "signup":
         break;
@@ -91,3 +100,4 @@ switch ($url_arr[0]) {
         include "components/footer.php";
         break;
 }
+
