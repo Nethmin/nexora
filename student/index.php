@@ -44,9 +44,6 @@
         <div>
             <a href="student/login">Log in</a>                <!--login should be in the right corner-->
         </div>
-        <div>
-            <a href="student/login">Log in</a>                <!--login should be in the right corner-->
-        </div>
     </nav>
 </section>
 
@@ -54,8 +51,6 @@
 
 <?php
 global $url_arr;
-//$url_arr = array("home", "login", "signup","help","about","scholarships","health","resources");
-//$url_arr = array_slice($url_arr, 1);
 switch ($url_arr[2]) {
     case "home":
         include "home.php";
