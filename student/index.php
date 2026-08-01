@@ -42,11 +42,13 @@
             <a href="student/help">Help</a>
         </div>
         <div>
-            <a href="student/login">Log in</a>                <!--login should be in the right corner-->
+            <a href="student/login2">Log in</a>                <!--login should be in the right corner-->
+        </div>
+        <div>
+            <a href="student/logout">Log Out</a>                <!--login should be in the right corner-->
         </div>
     </nav>
 </section>
-
 
 
 <?php
@@ -57,6 +59,12 @@ switch ($url_arr[2]) {
         break;
     case "login":
         include "login.php";
+        break;
+    case "login2":
+        include "login2.php";
+        break;
+    case "logout":
+        include "logout.php";
         break;
     case "signup":
         include "signup.php";
