@@ -9,7 +9,7 @@
             <h1>Introduction</h1>
             <?php
         } else { ?>
-            <h1>Hi <?php echo $_SESSION["full_name"] ?>!</h1>  <!--todo replace with full name-->
+            <h1>Hi <?php echo $_SESSION["full_name"] ?>!</h1>
             <?php
         }
         ?>
