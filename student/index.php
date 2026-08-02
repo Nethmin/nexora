@@ -32,21 +32,32 @@
                 <a href="#">Lend</a>
             </div>
         </div>
-        <div>
-            <a href="student/dashboard">Dashboard</a>
-        </div>
+
         <div>
             <a href="student/about">About</a>                <!--about is at the bottom-->
         </div>
         <div>
             <a href="student/help">Help</a>
         </div>
-        <div>
-            <a href="student/login2">Log in</a>                <!--login should be in the right corner-->
-        </div>
-        <div>
-            <a href="student/logout">Log Out</a>                <!--login should be in the right corner-->
-        </div>
+        <?php
+        session_start();
+        if (!isset($_SESSION["role"]) || $_SESSION["role"] !== "student") {
+            ?>
+            <div>
+                <a href="student/login">Log in</a>                <!--login should be in the right corner-->
+            </div>
+            <?php
+        } else { ?>
+            <div>
+                <a href="student/dashboard">Dashboard</a>
+            </div>
+            <div>
+                <a href="student/logout">Log Out</a>                <!--login should be in the right corner-->
+            </div>
+            <?php
+        }
+        ?>
+
     </nav>
 </section>
 
@@ -59,9 +70,6 @@ switch ($url_arr[2]) {
         break;
     case "login":
         include "login.php";
-        break;
-    case "login2":
-        include "login2.php";
         break;
     case "logout":
         include "logout.php";
@@ -77,6 +85,9 @@ switch ($url_arr[2]) {
         break;
     case "scholarships":
         include "scholarships.php";
+        break;
+    case "scholarship_application":
+        include "scholarship_application.php";
         break;
     case "health":
         include "health.php";

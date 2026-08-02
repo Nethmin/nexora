@@ -1,27 +1,34 @@
 <?php
+session_start();
 $errorMsg = "";
 $successMsg = "";
 
-if (isset($_POST["email"])) {
+if (isset($_POST["login"])) {
 
     include "config/db.php";
 
-    $email = $_POST["email"];
+    $login = $_POST["login"];
     $password = $_POST["password"];
 
-    $stmt = $pdo->prepare("SELECT password FROM users WHERE email = ?");
+    $stmt = $pdo->prepare(
+            "SELECT * FROM users WHERE email = ? OR registration_no = ?");
 
-    $stmt->execute([$email]);
+    $stmt->execute([$login, $login]);
 
-    $storedHash = $stmt->fetchColumn();
+    $user = $stmt->fetch();
+    if ($user && password_verify($password, $user["password"])) {
+        $_SESSION["email"] = $user["email"];
+        $_SESSION["full_name"] = $user["full_name"];
+        $_SESSION["faculty"] = $user["faculty"];
+        $_SESSION["registration_no"] = $user["registration_no"];
+        $_SESSION["role"] = $user["role"];
 
-    if ($storedHash === false) {
-        $errorMsg = "Wrong Email or Password.";
-    } elseif (password_verify($password, $storedHash)) {
-        $stmt4 = $pdo->prepare("SELECT role FROM users WHERE email = ?");
-        $stmt4->execute([$email]);
-        $loginRole = $stmt4->fetchColumn();
-        $successMsg = "Login Successful.";
+        if ($user["role"] === "admin") {
+            header("Location: /nexora2/admin/dashboard");
+        } else {
+            header("Location: /nexora2/student/home");
+        }
+        exit();
     } else {
         $errorMsg = "Wrong Email or Password.";
     }
@@ -34,24 +41,11 @@ if (isset($_POST["email"])) {
         <?php if ($errorMsg != "") {
             echo "<p class='login-message-error'>$errorMsg</p>";
         } ?>
-        <?php if ($successMsg != "") {
-            if ($loginRole == "student") {
-                header("Location: /nexora2/student/home");
-            } else {
-                header("Location: /nexora2/admin/dashboard");
-            }
-            exit();
-        }
-        ?>
 
         <div class="inputbox">
-            <input id="email" type="email" name="email" required>
-            <label for="email">Email Address</label>
+            <input id="login" type="text" name="login" required>
+            <label for="login">Email Or Registration No.</label>
         </div>
-        <!--        <div class="inputbox">-->
-        <!--            <input id="registration_no" type="text" name="registration_no" required>-->
-        <!--            <label for="registration_no">Registration Number</label>-->
-        <!--        </div>-->
         <div class="inputbox">
             <input id="password" type="password" name="password" required>
             <label for="password">Password</label>

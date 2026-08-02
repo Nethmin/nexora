@@ -44,5 +44,22 @@
     </div>
 </section>
 <section class="content">
-        <p>Please <a class = "special-a" href = "public/login">log in</a> to apply for a scholarship</p>
+    <?php
+    session_start();
+
+    if (!isset($_SESSION["role"]) || $_SESSION["role"] !== "student") {
+        ?>
+        <div>
+            <h1>Apply for a Scholarship</h1>
+            <a href="student/login" class="btn-submit">Apply Now</a>
+        </div>
+        <?php
+    } else { ?>
+        <div>
+            <h1>Apply for a Scholarship</h1>
+            <a href="student/scholarship_application" class="btn-submit">Apply Now</a>
+        </div>
+        <?php
+    }
+    ?>
 </section>
