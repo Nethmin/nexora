@@ -45,6 +45,9 @@
         <div>
             <a href="admin/help">Help</a>
         </div>
+        <div>
+            <a href="student/logout">Log Out</a>                <!--login should be in the right corner-->
+        </div>
 
     </nav>
 </section>

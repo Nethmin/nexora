@@ -54,6 +54,9 @@
             <div>
                 <a href="student/logout">Log Out</a>                <!--login should be in the right corner-->
             </div>
+            <div>
+                <a href="student/complaints">Complaints</a>                <!--login should be in the right corner-->
+            </div>
             <?php
         }
         ?>
@@ -97,6 +100,9 @@ switch ($url_arr[2]) {
         break;
     case "dashboard":
         include "dashboard.php";
+        break;
+    case "complaints":
+        include "complaints.php";
         break;
     default:
         include "components/_404.php";
