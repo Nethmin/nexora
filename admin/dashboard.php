@@ -1,7 +1,7 @@
 <!--todo remove inline styles-->
 <section class="content-introduction">
     <div>
-        <h1>Complaints</h1>
+        <h1>Admin Dashboard</h1>
         <p>Comprehensive overview and management of Nexora systems.</p>
     </div>
 </section>
