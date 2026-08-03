@@ -2,8 +2,6 @@
 
     <div>
         <?php
-        session_start();
-
         if (!isset($_SESSION["role"]) || $_SESSION["role"] !== "student") {
             ?>
             <h1>Introduction</h1>

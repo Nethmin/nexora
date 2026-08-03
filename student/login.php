@@ -11,7 +11,8 @@ if (isset($_POST["login"])) {
     $password = $_POST["password"];
 
     $stmt = $pdo->prepare(
-            "SELECT * FROM users WHERE email = ? OR registration_no = ?");
+        "SELECT * FROM users WHERE email = ? OR registration_no = ?"
+    );
 
     $stmt->execute([$login, $login]);
 
@@ -24,9 +25,9 @@ if (isset($_POST["login"])) {
         $_SESSION["role"] = $user["role"];
 
         if ($user["role"] === "admin") {
-            header("Location: /nexora2/admin/dashboard");
+            header("Location: /nexora/admin/dashboard");
         } else {
-            header("Location: /nexora2/student/home");
+            header("Location: /nexora/student/home");
         }
         exit();
     } else {
@@ -53,12 +54,11 @@ if (isset($_POST["login"])) {
         <div class="forget">
 
             <a href="#">Forget Password<br></a>
-            <label for=""><input type="checkbox">Remember Me</label>        <!--there should be a sign in part-->
+            <label for=""><input type="checkbox">Remember Me</label> <!--there should be a sign in part-->
         </div>
-        <button>Log in</button>
+        <button class="login-button">Log in</button>
         <div class="register">
             <p>Don't have an account? <a href="student/signup">Register</a></p>
         </div>
     </form>
 </section>
-

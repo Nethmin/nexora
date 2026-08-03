@@ -3,8 +3,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nexora</title>
-    <base href="/nexora2/">
-    <link rel="stylesheet" href="/nexora2/style.css">
+    <base href="/nexora/">
+    <link rel="stylesheet" href="/nexora/style.css">
 </head>
 <body>
 <?php

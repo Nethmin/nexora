@@ -27,9 +27,9 @@
         <div class="dropdown">
             <a href="student/resources">Resource Hub</a>
             <div class="dropdown-content">
-                <a href="#">Request</a>
-                <a href="#">Donate</a>
-                <a href="#">Lend</a>
+                <a href="student/resource_request">Request</a>
+                <a href="student/resource_donate">Donate</a>
+                <a href="student/resource_lend">Lend</a>
             </div>
         </div>
 
@@ -103,6 +103,15 @@ switch ($url_arr[2]) {
         break;
     case "resources":
         include "resources.php";
+        break;
+    case "resource_request":
+        include "resource_request.php";
+        break;
+    case "resource_donate":
+        include "resource_donate.php";
+        break;
+    case "resource_lend":
+        include "resource_lend.php";
         break;
     case "dashboard":
         include "dashboard.php";

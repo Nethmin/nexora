@@ -2,5 +2,5 @@
 session_start();
 $_SESSION=[];
 session_destroy();
-header("Location: /nexora2/student/login");
+header("Location: /nexora/student/login");
 exit();

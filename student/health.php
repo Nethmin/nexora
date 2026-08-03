@@ -62,7 +62,6 @@
     <div>
         <h1>Book an Appointment</h1>
         <?php
-        session_start();
         if (!isset($_SESSION["role"]) || $_SESSION["role"] !== "student") {
             ?>
             <a href="student/login" class="btn-submit">Apply Now</a>
