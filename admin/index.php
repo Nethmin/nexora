@@ -1,6 +1,6 @@
 <section class="ribbon">
     <nav class="navbar">
-        <img class="logo" src="public/images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of NEXORA">
+        <img class="logo" src="student/images/Gemini_Generated_Image_djwkmgdjwkmgdjwk.png" alt="Logo of NEXORA">
         <div class="dropdown">
             <a href="admin/dashboard">Dashboard</a>
             <div class="dropdown-content">

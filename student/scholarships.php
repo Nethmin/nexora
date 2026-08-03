@@ -44,22 +44,18 @@
     </div>
 </section>
 <section class="content">
-    <?php
-    session_start();
-
-    if (!isset($_SESSION["role"]) || $_SESSION["role"] !== "student") {
-        ?>
-        <div>
-            <h1>Apply for a Scholarship</h1>
+    <div>
+        <h1>Apply for a Scholarship</h1>
+        <?php
+        session_start();
+        if (!isset($_SESSION["role"]) || $_SESSION["role"] !== "student") {
+            ?>
             <a href="student/login" class="btn-submit">Apply Now</a>
-        </div>
-        <?php
-    } else { ?>
-        <div>
-            <h1>Apply for a Scholarship</h1>
+            <?php
+        } else { ?>
             <a href="student/scholarship_application" class="btn-submit">Apply Now</a>
-        </div>
-        <?php
-    }
-    ?>
+            <?php
+        }
+        ?>
+    </div>
 </section>

@@ -95,6 +95,12 @@ switch ($url_arr[2]) {
     case "health":
         include "health.php";
         break;
+    case "health_request":
+        include "health_request.php";
+        break;
+    case "health_slot":
+        include "health_slot.php";
+        break;
     case "resources":
         include "resources.php";
         break;

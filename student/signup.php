@@ -1,6 +1,6 @@
 <?php
 $errorMsg = "";
-$successMsg = "";
+$successMsg = "";  /*todo success go to login*/
 
 if (isset($_POST['email'])) {
     include "config/db.php";
